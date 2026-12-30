@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:O;src:url(outfit-latin-wght-normal.woff2);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:O;color:#fff;position:relative}
+canvas{position:absolute;inset:0}
+#cap{position:absolute;left:70px;right:70px;top:1330px;text-align:center;font-weight:900;font-size:84px;line-height:1.08;text-transform:uppercase;-webkit-text-stroke:16px #000;paint-order:stroke fill}
+#cap b{color:#ff4a64}
+#ui{position:absolute;inset:0}
+.title{position:absolute;left:0;right:0;top:250px;text-align:center;font-weight:900;font-size:112px;line-height:1;letter-spacing:-2px;text-shadow:0 0 40px #ff2d4d,0 8px 0 #5a0918}
+.card{position:absolute;left:150px;width:780px;top:560px;background:#0a0a0cf2;border:3px solid #3a1820;border-radius:34px;padding:38px 42px}
+.card h3{font-size:46px;margin-bottom:24px}.f{background:#17171b;border:3px solid #34343c;border-radius:20px;height:96px;font-size:46px;line-height:90px;padding:0 28px;margin-bottom:20px;font-weight:600;color:#fff}
+.f i{color:#777;font-style:normal}.timer{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:900;font-size:170px;font-variant-numeric:tabular-nums;text-shadow:0 0 50px #ff2d4d}
+.lab{position:absolute;left:0;right:0;text-align:center}
+.chip{display:inline-block;background:#ff2d4d;border-radius:28px;padding:14px 44px 18px;font-weight:900;font-size:78px;box-shadow:0 10px 0 #7a0c1e}
+.w{background:#fff;color:#14040a;box-shadow:0 10px 0 #999}
+</style><body><div id=ui></div><div id=cap></div>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type=module src=main.js></script></body>

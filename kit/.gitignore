@@ -1,0 +1,9 @@
+node_modules/
+voice/
+vo/
+fr/
+*.mp4
+*.wav
+*.jpg
+*.log
+__pycache__/

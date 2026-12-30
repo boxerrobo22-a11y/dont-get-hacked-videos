@@ -1,0 +1,52 @@
+# DON'T GET HACKED: Shorts guide
+
+Everything in the videos is in English. Format: 1080x1920, 30 fps, 15 to 45 seconds.
+Channel: https://www.youtube.com/@dontgethacked.1 (id UCtofiu1fM-F7ZJVvzXgXY2g, uploads playlist UUtofiu1fM-F7ZJVvzXgXY2g)
+Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discord.gg/yJjS89QzD
+
+## Facts you may use (nothing else about the game)
+- Multiplayer browser game. Pick a name and a one-letter password, then a survival timer runs.
+- Passwords go from 1 up to 5 letters. Players crack each other's passwords.
+- Leaderboards, titles, name colors, a special ability for first place.
+- Coins and a shop. Coins are kept when you get hacked.
+- Own music on your profile, profile likes (one per player, no dislikes), friends by request.
+- Clans with up to 25 players; the founder can require a number of hacks to join.
+- The owner can be hacked too and is on the leaderboard.
+- The team is looking for admins, Discord moderators and testers, and wants feedback.
+
+## Never
+- Invented player numbers, reviews, quotes, records, giveaways, prizes, dates or updates.
+- Staged clips presented as real gameplay or real players. These are animations.
+- Tips for real hacking, or anything that suggests real accounts are hacked.
+- Roblox or any other brand, logo, character, song, meme footage or real person. All characters, music and pictures are made by the kit.
+- Asking for likes, subs or comments in exchange for something.
+
+## Kit (folder kit/)
+1. `./setup.sh` (about 350 MB voice model, 3D library)
+2. Write `script.json`: [[key, line], ...]. `python3 vo.py` speaks it. It exits 3 and lists every OOV word that was SKIPPED: fix with `python3 lexfix.py word` or reword, then run again until none is left. VOICE: 18 puck, 16 michael, 14 fenrir, 11 adam, 3 heart, 2 bella, 7 nova, 9 sarah. SPEED around 1.
+3. `main.js` is example 1 (three.js). `window.draw(t)` draws the frame at second t, `window.DUR` is the length, `window.VO` the lines, `window.ready=1` when loaded. Keep those four. Everything else can be rewritten: other scenes, camera, colors, or no 3D at all (2D canvas, HTML/CSS, SVG, pixel art).
+4. `audio.py` writes mix.wav (voice, own synth music, effects). Its effect times belong to example 1: rewrite them for your scenes, and change tempo, chords and sounds.
+5. `python3 shot.py` saves test frames of every scene to fr/. LOOK at them. Fix cut-off text, overlaps and empty scenes before rendering.
+6. `./build.sh` renders out.mp4 (5 to 8 minutes; run with a 10 minute limit). Look at a contact sheet of it.
+7. `./host.sh dont-get-hacked-short-N.mp4` prints a public URL for the YouTube upload.
+
+Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px. At 42 degrees fov the visible half width is about 0.21 x camera distance.
+
+## Idea pool (each once, then invent new ones)
+1. "I hacked the number one player": tense heist on the leaderboard's top spot
+2. One letter vs five letters: how many combinations (26 against 11,881,376, plain A to Z)
+3. Story: the owner thought he was safe
+4. "Worst passwords you can pick" (A, first letter of your name)
+5. A day in the life of a one-letter password (the password is the character)
+6. "POV: you are first place and everyone knows it"
+7. Clan of 25 against one player
+8. The coin rule: you lose the timer, you keep the coins
+9. "We are looking for admins": job interview comedy
+10. Nature documentary about hackers in the wild
+11. Horror style: something is guessing your letter
+12. 5 levels of players: noob to first place
+13. Arcade / 8-bit intro of the game
+14. Quiz: can you guess the letter in 5 seconds?
+
+## Style pool (never the same as either of the last two videos)
+3D blocky in a new world (space, snow, neon city, candy, underwater) · 8-bit pixel art · paper cut-out · comic panels with halftone · terminal / green code screen · kinetic typography · chalkboard doodle · neon outlines on black · isometric toy diorama · claymation-like soft 3D · retro TV commercial · blueprint
