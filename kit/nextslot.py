@@ -4,8 +4,8 @@ import sys
 from datetime import datetime,timedelta
 from zoneinfo import ZoneInfo
 Z=ZoneInfo('Europe/Berlin')
-# Owner's windows: Mon 9-10, Tue 6-7, Fri 22-23, Sat 17-18, Sun 9-10 (Berlin time)
-SLOTS={0:9,1:6,4:22,5:17,6:9};MINUTE=20
+# Owner's windows: Mon 9-10, Tue 6-7, Wed 6-7, Thu 6-7, Fri 22-23, Sat 17-18, Sun 9-10 (Berlin time)
+SLOTS={0:9,1:6,2:6,3:6,4:22,5:17,6:9};MINUTE=20
 def read(x):
     return datetime.fromtimestamp(float(x),Z) if x.replace('.','').isdigit() else datetime.fromisoformat(x.replace('Z','+00:00')).astimezone(Z)
 taken={(t.date(),t.hour) for t in map(read,sys.argv[1:])}
