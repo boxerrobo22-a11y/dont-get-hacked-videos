@@ -6,7 +6,7 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 
 ## Facts you may use (nothing else about the game)
 - Multiplayer browser game. Pick a name and a one-letter password, then a survival timer runs.
-- Passwords go from 1 up to 5 letters. Players crack each other's passwords.
+- Passwords start with 1 letter. Every 24 hours of survival unlocks one more letter, up to 7. (Short 1 said five: do not repeat that.) Players crack each other's passwords. Getting hacked resets the timer and the password. The timer also runs while you are offline.
 - Leaderboards, titles, name colors, a special ability for first place.
 - Coins and a shop. Coins are kept when you get hacked.
 - Own music on your profile, profile likes (one per player, no dislikes), friends by request.
@@ -34,7 +34,7 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 
 ## Idea pool (each once, then invent new ones)
 1. "I hacked the number one player": tense heist on the leaderboard's top spot
-2. One letter vs five letters: how many combinations (26 against 11,881,376, plain A to Z)
+2. One letter vs seven letters: how many combinations (26 against 8,031,810,176, plain A to Z)
 3. Story: the owner thought he was safe
 4. "Worst passwords you can pick" (A, first letter of your name)
 5. A day in the life of a one-letter password (the password is the character)
