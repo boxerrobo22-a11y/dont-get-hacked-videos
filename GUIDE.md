@@ -12,6 +12,11 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 - Missions: 50 levels against computers in 5 worlds (The Basement, Neon Mall, Megacorp, Orbit, The Vault), each with a boss. Puzzles: crack the word, break the cipher, copy the signal, find the bytes, find the route, shut it down. Endless mode with its own leaderboard.
 - Daily hack: one 5-letter word a day, the same for everyone, 6 tries, result can be shared.
 - Duels: both players get the same 3 puzzles, more solved wins, then the faster time. For fun or for up to 500 coins.
+- Heist: 10 rooms, 3 lives, take a perk after every room and go deeper or leave with the loot. The last room is the vault.
+- Boss of the week: everybody fights together against one boss, a new one every Monday.
+- The network: a map with 12 servers that players take and protect with puzzles, they earn coins.
+- Hideout: decorate your own hacker room (cat, robot dog, tiny dragon, arcade machine, throne), everyone can see it.
+- Invite friends: both get 150 coins when the friend reaches level 5.
 - 5 practice bots every day (always say that they are bots).
 - Live events by themselves every 2 hours, and a show with 6 events every evening at 7 pm German time.
 - Levels, skills, 62 achievements, weekly league. No email needed to sign up.
@@ -64,6 +69,8 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 18. Revenge story: hacked at 3 am, half of the time back by breakfast
 19. Boss fight trailer for one of the 5 mission worlds
 20. The evening show: 6 events in a row
+22. Heist with a crew: greedy or smart? Leave at room 7 or open the vault
+23. Hideout makeover: from an old laptop to a throne with a tiny dragon
 21. Daily word: viewers guess along (use an invented example word, never today's)
 16. "0.0001 coins per click. How long until you are rich?"
 
