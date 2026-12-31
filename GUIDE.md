@@ -7,6 +7,14 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 ## Facts you may use (nothing else about the game)
 - Multiplayer browser game. Pick a name and a one-letter password, then a survival timer runs.
 - Passwords start with 1 letter. Letter 2 unlocks after 6 hours, letters 3 and 4 after 24 more hours each. Letters 5 to 7 can only be bought for a lot of coins. (Short 1 said five letters: do not repeat that.) Players crack each other's passwords. Getting hacked resets the timer and the password. The timer also runs while you are offline.
+- Hacking is a puzzle: 3 tries per attack, every wrong try gives a hint. With 1 letter the hint is "earlier" or "later in the alphabet", with more letters green = right place, yellow = wrong place, gray = not in the password. After a failed attack the target is on alert for a while (30 minutes with 1 letter, up to 2 days with 7). Hints stay until the password changes.
+- After an attack the victim can change the password for free, once every 3 hours. Revenge: hack back within 24 hours, 5 tries, and half of the lost time comes back. New accounts are protected for 30 minutes.
+- Missions: 50 levels against computers in 5 worlds (The Basement, Neon Mall, Megacorp, Orbit, The Vault), each with a boss. Puzzles: crack the word, break the cipher, copy the signal, find the bytes, find the route, shut it down. Endless mode with its own leaderboard.
+- Daily hack: one 5-letter word a day, the same for everyone, 6 tries, result can be shared.
+- Duels: both players get the same 3 puzzles, more solved wins, then the faster time. For fun or for up to 500 coins.
+- 5 practice bots every day (always say that they are bots).
+- Live events by themselves every 2 hours, and a show with 6 events every evening at 7 pm German time.
+- Levels, skills, 62 achievements, weekly league. No email needed to sign up.
 - Leaderboards, titles, name colors, a special ability for first place.
 - From 3 letters on, you can reveal one letter of a player's password for 200 coins, without its position.
 - Clicker: tap a big HACK button, buy 12 upgrades that change how the button looks, from 0.0001 up to 5 coins per click, with its own leaderboard for the most clicks.
@@ -52,6 +60,11 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 14. Quiz: can you guess the letter in 5 seconds?
 
 15. The HACK button gets bigger and wilder with every upgrade (clicker)
+17. How to crack one letter in 5 tries (always guess the middle of what is left)
+18. Revenge story: hacked at 3 am, half of the time back by breakfast
+19. Boss fight trailer for one of the 5 mission worlds
+20. The evening show: 6 events in a row
+21. Daily word: viewers guess along (use an invented example word, never today's)
 16. "0.0001 coins per click. How long until you are rich?"
 
 ## Style pool (never the same as either of the last two videos)
