@@ -6,8 +6,11 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 
 ## Facts you may use (nothing else about the game)
 - Multiplayer browser game. Pick a name and a one-letter password, then a survival timer runs.
-- Passwords start with 1 letter. Every 24 hours of survival unlocks one more letter, up to 7. (Short 1 said five: do not repeat that.) Players crack each other's passwords. Getting hacked resets the timer and the password. The timer also runs while you are offline.
+- Passwords start with 1 letter. Letter 2 unlocks after 6 hours, letters 3 and 4 after 24 more hours each. Letters 5 to 7 can only be bought for a lot of coins. (Short 1 said five letters: do not repeat that.) Players crack each other's passwords. Getting hacked resets the timer and the password. The timer also runs while you are offline.
 - Leaderboards, titles, name colors, a special ability for first place.
+- From 3 letters on, you can reveal one letter of a player's password for 200 coins, without its position.
+- Clicker: tap a big HACK button, buy 12 upgrades that change how the button looks, from 0.0001 up to 5 coins per click, with its own leaderboard for the most clicks.
+- Settings page with colors, presets, streamer mode and more; background music.
 - Coins and a shop. Coins are kept when you get hacked.
 - Own music on your profile, profile likes (one per player, no dislikes), friends by request.
 - Clans with up to 25 players; the founder can require a number of hacks to join.
@@ -47,6 +50,9 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 12. 5 levels of players: noob to first place
 13. Arcade / 8-bit intro of the game
 14. Quiz: can you guess the letter in 5 seconds?
+
+15. The HACK button gets bigger and wilder with every upgrade (clicker)
+16. "0.0001 coins per click. How long until you are rich?"
 
 ## Style pool (never the same as either of the last two videos)
 3D blocky in a new world (space, snow, neon city, candy, underwater) · 8-bit pixel art · paper cut-out · comic panels with halftone · terminal / green code screen · kinetic typography · chalkboard doodle · neon outlines on black · isometric toy diorama · claymation-like soft 3D · retro TV commercial · blueprint
