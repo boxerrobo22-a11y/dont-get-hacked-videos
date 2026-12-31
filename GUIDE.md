@@ -40,10 +40,12 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 ## Kit (folder kit/)
 1. `./setup.sh` (about 350 MB voice model, 3D library)
 2. Write `script.json`: [[key, line], ...]. `python3 vo.py` speaks it. It exits 3 and lists every OOV word that was SKIPPED: fix with `python3 lexfix.py word` or reword, then run again until none is left. VOICE: 18 puck, 16 michael, 14 fenrir, 11 adam, 3 heart, 2 bella, 7 nova, 9 sarah. SPEED around 1.
+   To speak the letter A write `ayy` in script.json (plain `a` is not safe) and keep your own caption text in main.js.
 3. `main.js` is example 1 (three.js). `window.draw(t)` draws the frame at second t, `window.DUR` is the length, `window.VO` the lines, `window.ready=1` when loaded. Keep those four. Everything else can be rewritten: other scenes, camera, colors, or no 3D at all (2D canvas, HTML/CSS, SVG, pixel art).
 4. `audio.py` writes mix.wav (voice, own synth music, effects). Its effect times belong to example 1: rewrite them for your scenes, and change tempo, chords and sounds.
 5. `python3 shot.py` saves test frames of every scene to fr/. LOOK at them. Fix cut-off text, overlaps and empty scenes before rendering.
 6. `./build.sh` renders out.mp4 (5 to 8 minutes; run with a 10 minute limit). Look at a contact sheet of it.
+   Grainy styles get big: if out.mp4 is over 40 MB, encode it once more with crf 24 before hosting.
 7. `./host.sh dont-get-hacked-short-N.mp4` prints a public URL for the YouTube upload.
 
 Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px. At 42 degrees fov the visible half width is about 0.21 x camera distance.
