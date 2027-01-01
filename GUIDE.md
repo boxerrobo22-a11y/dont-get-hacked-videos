@@ -87,5 +87,8 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 ## Style pool (never the same as either of the last two videos)
 3D blocky in a new world (space, snow, neon city, candy, underwater) · 8-bit pixel art · paper cut-out · comic panels with halftone · terminal / green code screen · kinetic typography · chalkboard doodle · neon outlines on black · isometric toy diorama · claymation-like soft 3D · retro TV commercial · blueprint
 
+## YouTube times (set by the owner on 1 Jan 2027, Berlin time)
+Friday 16:00 and 19:00, every other day 18:00 and 21:00. Build first, then run `python3 kit/ytslot.py` again and again until it prints GO, and only then upload.
+
 ## TikTok (account dont.get.hacked1, through Buffer)
 Only at the owner's times, Berlin time: Mon 9-10, Tue 6-7, Wed 6-7, Thu 6-7, Fri 22-23, Sat 17-18, Sun 9-10. `python3 kit/nextslot.py <taken times>` prints the next free one.
