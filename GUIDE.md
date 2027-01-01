@@ -30,6 +30,12 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 - The owner can be hacked too and is on the leaderboard.
 - The team is looking for admins, Discord moderators and testers, and wants feedback.
 
+## How viewers get to the game (binding, since 1 Jan 2027)
+Links in Shorts descriptions and comments cannot be tapped, and the TikTok bio link is plain text too. After 2,750 views only a handful of people found the game. So every video must:
+- keep the name DON'T GET HACKED visible and say it clearly once, and say that it is a free browser game without download
+- end with about 3 seconds of a large, simple call to action, shown AND spoken: "Tap our name, then the link." Show it as two steps (1. tap our name, 2. tap the link). No other request in the same seconds.
+- start from something a viewer can play right now, not only a story about characters
+
 ## Never
 - Invented player numbers, reviews, quotes, records, giveaways, prizes, dates or updates.
 - Staged clips presented as real gameplay or real players. These are animations.
