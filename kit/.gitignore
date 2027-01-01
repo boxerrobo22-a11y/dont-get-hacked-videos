@@ -8,3 +8,5 @@ fr/
 *.log
 __pycache__/
 l.txt
+!site/*.mp4
+fr_site/

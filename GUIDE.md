@@ -30,6 +30,14 @@ Game: https://dont-get-hacked.boxerrobo22.workers.dev/   Discord: https://discor
 - The owner can be hacked too and is on the leaderboard.
 - The team is looking for admins, Discord moderators and testers, and wants feedback.
 
+## Stay close to the real website (binding, wish of the owner since 1 Jan 2027)
+Many earlier videos were cartoon stories about ONE single function (only the clicker, only the heist). Viewers did not learn what the game is and did not recognise the website afterwards. From now on:
+- Real recordings of the website (kit/site, see below) fill at least two thirds of the video, large enough to read on a phone. The first one is visible within the first 2 seconds. Drawn or 3D parts only support them (background, hook, transitions, reactions).
+- Every video explains the WHOLE game in simple words: your survival timer runs, a password of one letter protects you, you hack others with hints, others can hack you and your timer is gone, you take revenge, the leaderboard shows who survives longest. Then 2 to 4 other things you can do (missions, heist, boss, hideout, daily word, live events, network, shop, clicker). Never a video about one function only. An idea gives the angle and the hook, not the only content.
+- Show on screen what the voice says at that moment. Do not draw invented menus, buttons or screens of the game: if there is no recording of something, say it without showing it or leave it out.
+- The players in the recordings are invented demo players. Show a small line such as "real game screens, demo players" and never talk about them as real people or real records.
+- Videos still have to differ: other hook, angle (story of one player, challenge, countdown, mistakes, day 1 to day 7, quiz, fast tour, comparison), script, order and choice of clips, frame (phone, full screen with zoom, split screen, phone in a 3D scene), background, captions, voice and music. Do not reuse the script or the look of kit/example-site.
+
 ## How viewers get to the game (binding, since 1 Jan 2027)
 Links in Shorts descriptions and comments cannot be tapped, and the TikTok bio link is plain text too. After 2,750 views only a handful of people found the game. So every video must:
 - keep the name DON'T GET HACKED visible and say it clearly once, and say that it is a free browser game without download
@@ -38,7 +46,7 @@ Links in Shorts descriptions and comments cannot be tapped, and the TikTok bio l
 
 ## Never
 - Invented player numbers, reviews, quotes, records, giveaways, prizes, dates or updates.
-- Staged clips presented as real gameplay or real players. These are animations.
+- Demo players presented as real players. Edited or invented game screens: use the recordings as they are (crop, zoom and speed are fine).
 - Tips for real hacking, or anything that suggests real accounts are hacked.
 - Roblox or any other brand, logo, character, song, meme footage or real person. All characters, music and pictures are made by the kit.
 - Asking for likes, subs or comments in exchange for something.
@@ -54,11 +62,35 @@ Links in Shorts descriptions and comments cannot be tapped, and the TikTok bio l
    Grainy styles get big: if out.mp4 is over 40 MB, encode it once more with crf 24 before hosting.
 7. `./host.sh dont-get-hacked-short-N.mp4` prints a public URL for the YouTube upload.
 
+### Real website recordings
+`./clips.sh` once (makes fr_site/). Then in main.js: `import {clips,phone,LEN} from './site.js'`, `await clips(['06-revenge'])`, and in draw `phone(ctx,'06-revenge',second,{cx,top,w,zoom,fx,fy,r,a,frame})`. Needs a 2D canvas; in three.js draw into a canvas and use it as a texture. Recordings are 780x1560, 30 fps. With w=870 a zoom over 1.12 cuts the text at the sides. Popups sit in the upper two thirds of the page.
+| clip | seconds | shows |
+|---|---|---|
+| 01-start | 6.7 | front page, guess the letter of a practice computer, ACCESS GRANTED, sign up, timer starts |
+| 02-timer | 4.4 | home page with a running timer, scrolls down |
+| 03-hack-one-letter | 4.5 | player list, attack, first wrong letter, hint "later in the alphabet" |
+| 04-access-granted | 3.5 | goes on from 03: right letter, ACCESS GRANTED, target loses the run |
+| 15-hack-four-letters | 5.5 | guesses TILT and MIND, green tiles, then the target is on alert |
+| 16-four-letters-cracked | 3.9 | goes on from 15 after the alert: MINT, ACCESS GRANTED |
+| 05-you-got-hacked | 5.1 | timer of 2 days, alarm "NightOwl_ hacked you", timer back at 0 |
+| 06-revenge | 6.4 | take revenge, crack the letter, timer jumps to 1 day |
+| 07-leaderboard | 3.4 | leaderboard scrolls |
+| 08-missions | 7.5 | mission map, puzzle "Shut it down" from about 4.3 s, three stars |
+| 09-heist | 6.3 | copy the signal, then pick a perk or leave with the loot (from about 4.7 s) |
+| 10-daily-word | 4.4 | daily word with CRANE and SLOTH (practice word, not a real day) |
+| 11-hideout | 6.8 | empty room gets decorated |
+| 12-boss | 4.2 | boss of the week, Fight |
+| 13-network | 4.4 | network map |
+| 14-shop | 4.8 | shop |
+| 17-clicker | 3.7 | HACK button |
+| 18-live-event | 4.2 | event "Catch the meteors!" (none is caught in the clip) |
+Pictures in site/*.png. A finished video made this way is in kit/example-site (copy its files into kit/ to try it): look at it for the technique, not as a template. Its render takes about one minute.
+
 Characters: check that shape, color and face together do not look like a known game figure (a round yellow bird with angry brows did, a paper bunny did not).
 
 Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px. At 42 degrees fov the visible half width is about 0.21 x camera distance.
 
-## Idea pool (each once, then invent new ones)
+## Idea pool (each once, then invent new ones; every idea is only the angle, the whole game is always explained)
 1. "I hacked the number one player": tense heist on the leaderboard's top spot
 2. One letter vs seven letters: how many combinations (26 against 8,031,810,176, plain A to Z)
 3. Story: the owner thought he was safe
@@ -84,7 +116,7 @@ Layout: keep text out of the top 130 px, the bottom 420 px and the right 130 px.
 21. Daily word: viewers guess along (use an invented example word, never today's)
 16. "0.0001 coins per click. How long until you are rich?"
 
-## Style pool (never the same as either of the last two videos)
+## Style pool (look of everything around the recordings; never the same as either of the last two videos)
 3D blocky in a new world (space, snow, neon city, candy, underwater) · 8-bit pixel art · paper cut-out · comic panels with halftone · terminal / green code screen · kinetic typography · chalkboard doodle · neon outlines on black · isometric toy diorama · claymation-like soft 3D · retro TV commercial · blueprint
 
 ## YouTube times (set by the owner on 1 Jan 2027, Berlin time)
