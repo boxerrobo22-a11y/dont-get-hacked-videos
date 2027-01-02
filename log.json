@@ -64,5 +64,28 @@
   "hook": "Room seven. One life left. Do you grab the bag and run, or go deeper?",
   "voice": 3,
   "tiktok": "skipped (2 posts already waiting)"
+ },
+ {
+  "n": 7,
+  "date": "2027-01-02T18:00+01:00",
+  "video_id": "EgI6OpsSfrk",
+  "title": "I Survived 2 Days. Then an Owl Guessed My Letter 🐑 #shorts",
+  "idea": "Pool idea 18 (revenge story), told from the middle: two days survived, hacked, REWIND, how it all works (name, one letter, timer, 2 tries with hints), back to the hack, revenge with 5 tries and half of the time back, coins kept: hideout, boss of the week, live event, leaderboard",
+  "style": "comic book with halftone and torn page turns, 2D canvas, Bangers font; website in the big panel, a sheep and an owl react in the strip below; surf rock 164 bpm",
+  "hook": "Two days. I survived two whole days. And then...",
+  "voice": 9,
+  "clips": [
+   "05-you-got-hacked",
+   "01-start",
+   "02-timer",
+   "03-hack-one-letter",
+   "04-access-granted",
+   "06-revenge",
+   "11-hideout",
+   "12-boss",
+   "18-live-event",
+   "07-leaderboard"
+  ],
+  "tiktok": "scheduled for 2027-01-03T09:20+01:00"
  }
 ]
